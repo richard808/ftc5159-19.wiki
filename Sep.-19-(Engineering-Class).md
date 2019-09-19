@@ -1,1 +1,1 @@
-e
+During engineering class, I had the chance to 
