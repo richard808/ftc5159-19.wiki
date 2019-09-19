@@ -14,13 +14,20 @@ Notes:
 * discussed game plan  
 * strategy so far:  
       * Autonomous    
-          * Drag foundation(10 points)    
+          * Drag foundation inside building site(10 points)    
           * get stones over skybridge(2 or 10 points)   
                 * claw either first and/or second block is skystone    
           * park under skybridge(5 pts)  
          Total amount of pts:    
          66% chance - 27pts  
          33% chance - 19pts 
-
+      * Endgame  
+          * Capstone(5 pts and 1 extra pt per level)  
+          * drag foundation out of building site(15 pts)  
+          * park in building site(10 pts) 
+          * skyscraper bonus(2 pts every level of highest building)  
+         Total amount of pts:  
+         30 + pts depending on height of skyscrapers  
+         Maximum possible according to strategy: 57+ pts depending on height of skyscrapers  
 TODO: 
 * finalize game plan and start working on robot
