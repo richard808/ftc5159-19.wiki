@@ -31,3 +31,7 @@ Notes:
          Maximum possible according to strategy: 57+ pts depending on height of skyscrapers  
 TODO: 
 * finalize game plan and start working on robot
+Plan for Friday:   
+ * work on robot  
+ * move motor back to make space to pick up block  
+ * start programming   
