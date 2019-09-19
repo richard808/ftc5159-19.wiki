@@ -13,8 +13,8 @@ Notes:
 * we have to shrink our robot in order to add on the parts we need to accomplish tasks
 * different programs we need for each possible path to score the points we want 
 * TODO: 
-design elevator 
-rack and pinion
-claw to grab block
-design cap stone
-come up with specific block-stacking plan
+- design elevator 
+- rack and pinion
+- claw to grab block
+- design cap stone
+- come up with specific block-stacking plan
