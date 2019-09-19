@@ -13,14 +13,14 @@ Notes:
 * Anna logged in materials that we recently purchased
 * discussed game plan  
 * strategy so far:  
-      * Autonomous 
-          * Drag foundation(10 points)     
-          * get stones over skybridge(2 or 10 points) 
-                * claw either first and/or second block is skystone 
-          * park under skybridge(5 pts) 
-         Total amount of pts:   
-         66% chance - 27pts 
-         33% chance - 19pts
+      * Autonomous    
+          * Drag foundation(10 points)    
+          * get stones over skybridge(2 or 10 points)   
+                * claw either first and/or second block is skystone    
+          * park under skybridge(5 pts)  
+         Total amount of pts:    
+         66% chance - 27pts  
+         33% chance - 19pts 
 
 TODO: 
 * finalize game plan and start working on robot
