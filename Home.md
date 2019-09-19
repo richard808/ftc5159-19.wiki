@@ -1,6 +1,6 @@
 Welcome to the ftc5159-19 wiki!
 
-We hold regular meetings.  The following is the meeting notes.
+We hold regular meetings.  The following are the meeting notes.
 
  * [Sep 7, 2019](meeting-notes-on-Sep-7,-2019) 
  * [Sep 13, 2019](meeting-notes-on-Sep-13,-2019) 
