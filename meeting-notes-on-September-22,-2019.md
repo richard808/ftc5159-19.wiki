@@ -6,7 +6,7 @@ Place: Coach's house
 
 Attendees: 6 members, Albert, Anna, Eddie, Felicia, and Brayden  
 
-Goal: Connect the phones to a computer and rack and pin-in claw
+Goal: Connect the phones to a computer and build the rack and pin-in claw
  
 Notes:
  * Coach Blake came over and helped us build the rack and pin-in claw  
