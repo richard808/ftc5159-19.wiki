@@ -1,4 +1,4 @@
-* Time: 3:30 P.M - 5:30 P.M.
+* Time: 3:30 P.M - 5:30 P.M
 * Attendees: 6 members: Albert, Anna, Brayden, Eddie, Felicia, Iris
 * Goal: Finalize robot design and order/record parts
 * Notes:
