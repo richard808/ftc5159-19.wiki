@@ -1,6 +1,6 @@
-Time: 3:30 P.M - 5:30 P.M
-Attendees: 6 members: Albert, Anna, Brayden, Eddie, Felicia, Iris
-Goal: Finalize robot design and order/record parts
+Time: 3:30 P.M - 5:30 P.M.
+Attendees: 6 members: Albert, Anna, Brayden, Eddie, Felicia, Iris.
+Goal: Finalize robot design and order/record parts.
 Notes:
 * In the beginning of the meeting, we found out that the online cart had been cleared (by default from the company). We then had to find all of the items again.
 * We discussed how we would design the robot and how we would grab the blocks for scoring.
