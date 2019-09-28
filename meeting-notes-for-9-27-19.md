@@ -14,3 +14,6 @@ We realized the errors given may be a result of how outdated our phones are and 
 TODO:
 Finish connecting the phones to the computer
 Finish building the claw
+* Move motor up
+* Attach rack and pinion to c channel with L piece
+* Attach elevator to robot
