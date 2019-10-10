@@ -1,4 +1,4 @@
-Date: October 9, 2019 
+Date: October 2, 2019 
 
 Time: 3:15pm - 5:00pm  
 
