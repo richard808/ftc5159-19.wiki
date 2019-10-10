@@ -2,7 +2,7 @@ Date: October 2, 2019
 
 Time: 3:15pm - 5:00pm  
 
-Place: Castle Hall, Punahou School, Room 105
+Place: Castle Hall, Punahou School, Room 105  
 Attendees: 5 members, Albert, Anna, Eddie, Brayden, and Iris  
 
 Goal: Program robot to work and start programming according to game plan
