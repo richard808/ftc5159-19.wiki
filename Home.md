@@ -12,7 +12,6 @@ We hold regular meetings.  The following are the meeting notes.
  * [Oct 2, 2019](meeting-notes-on-October-2-2019)
  * [Oct 9, 2019](meeting-notes-on-October-9-2019)
  * [Oct 11, 2019](meeting-notes-on-October-11-2019)
- * [Oct 13, 2019](meeting-notes-on-October-13-2019)
  * [Oct 18, 2019](meeting-notes-on-October-18-2019)
  * [Oct 20, 2019](meeting-notes-on-October-20-2019)
  * [Oct 27, 2019](meeting-notes-on-October-27-2019)
