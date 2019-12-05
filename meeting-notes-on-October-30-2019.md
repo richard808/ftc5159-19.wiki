@@ -1,4 +1,4 @@
-Date: Sep 22, 2019
+Date: October 30, 2019
 
 Time: 3:30pm - 5:00pm
 
